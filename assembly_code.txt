@@ -1,0 +1,25 @@
+    START   200
+    READ    NUM1
+    READ    NUM2
+    MOVER   AREG, ='5'
+    MOVEM   AREG, CONST
+    MOVER   BREG, NUM1
+    ADD     BREG, NUM2
+    MOVEM   BREG, RESULT
+LOOP    MOVER   CREG,RESULT
+    SUB     CREG, ='1'
+    MOVEM   CREG, RESULT
+    COMP    CREG, CONST
+    BC      GT, LOOP
+    LTORG
+    PRINT   RESULT
+    STOP
+NUM1    DS      1
+NUM2    DS      1
+RESULT  DS      1
+TEMP    DS      1
+CONST   DC      '3'
+BASE    EQU     NUM1
+    ORIGIN  BASE + 4
+EXTRA   DC      '7'
+    END

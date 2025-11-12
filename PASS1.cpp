@@ -341,9 +341,9 @@ void generate_machine_code()
     {
         if(instruct[i].first=="AD")
         {
-            mach_opcode.push_back({NULL,NULL});
-            reg_opcode.push_back(NULL);
-            adrs.push_back(NULL);
+            mach_opcode.push_back({0,0});
+            reg_opcode.push_back(0);
+            adrs.push_back(0);
             continue;
         }
         mach_opcode.push_back({lc[i],instruct[i].second});
