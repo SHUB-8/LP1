@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "*.css": "html",
+        "iostream": "cpp"
+    }
+}
